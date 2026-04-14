@@ -1,0 +1,23 @@
+[package]
+name = "questboard"
+description = "Gamified bounty board on Stellar — post quests, complete tasks, earn XLM"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+version.workspace = true
+
+[package.metadata.stellar]
+cargo_inherit = true
+
+[lib]
+crate-type = ["cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+stellar-registry = "0.0.4"
+
+[dev-dependencies]
+stellar-xdr = { version = "23.0.0", features = ["curr", "serde"] }
+soroban-sdk = { workspace = true, features = ["testutils"] }

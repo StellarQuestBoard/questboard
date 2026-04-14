@@ -14,15 +14,15 @@ version = "23.4.0"
 
 [workspace.dependencies.stellar-access]
 git = "https://github.com/OpenZeppelin/stellar-contracts"
-tag = "v0.6.0"
+tag = "v0.7.1"
 
 [workspace.dependencies.stellar-macros]
 git = "https://github.com/OpenZeppelin/stellar-contracts"
-tag = "v0.6.0"
+tag = "v0.7.1"
 
 [workspace.dependencies.stellar-tokens]
 git = "https://github.com/OpenZeppelin/stellar-contracts"
-tag = "v0.6.0"
+tag = "v0.7.1"
 
 [profile.release]
 opt-level = "z"
